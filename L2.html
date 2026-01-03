@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Popup</title>
+  <style>
+    .popup {
+      display:none;
+      position:fixed;
+      top:50%;
+      left:50%;
+      transform:translate(-50%,-50%);
+      background:white;
+      padding:25px;
+      box-shadow:0 0 15px gray;
+    }
+  </style>
+</head>
+<body>
+
+<button onclick="show()">Submit Recommendation</button>
+
+<div class="popup" id="popup">
+  <h3>Thank you for leaving a recommendation!</h3>
+  <button onclick="hide()">OK</button>
+</div>
+
+<script>
+function show(){ document.getElementById("popup").style.display="block"; }
+function hide(){ document.getElementById("popup").style.display="none"; }
+</script>
+
+</body>
+</html>
